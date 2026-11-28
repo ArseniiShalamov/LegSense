@@ -43,10 +43,10 @@ LegSense/
 │   ├── scroll.js           Scroll-triggered reveal animations
 │   └── ambient.js          Background particles, glows and cursor attraction
 ├── assets/
-│   ├── front.svg           Front-view leg illustration
-│   ├── left.svg            Left-view leg illustration
-│   ├── right.svg           Right-view leg illustration
-│   └── back.svg            Back-view leg illustration
+│   ├── front-framed.svg           Front-view leg illustration
+│   ├── left-framed.svg            Left-view leg illustration
+│   ├── right-framed.svg           Right-view leg illustration
+│   └── back-framed.svg            Back-view leg illustration
 ├── docs/
 │   ├── EDITING.md          How to edit copy, styles and animations
 │   └── INTEGRATION.md      Future AI pipeline integration points
