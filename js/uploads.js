@@ -13,12 +13,12 @@ const selectedPhotos = new Map(),
 function updateScan() {
   const length = Number(lengthInput.value);
   scanAction.disabled =
-    selectedPhotos.size !== 3 || !lengthInput.value || length < 10 || length > 150;
+    selectedPhotos.size !== 4 || !lengthInput.value || length < 10 || length > 150;
   scanStatus.textContent =
-    selectedPhotos.size === 3
+    selectedPhotos.size === 4
       ? scanAction.disabled
-        ? "Three photos selected. Enter a leg length between 10 and 150 cm."
-        : "Three photos selected. Ready for the next step."
+        ? "Four photos selected. Enter a leg length between 10 and 150 cm."
+        : "Four photos selected. Ready for the next step."
       : "";
 }
 

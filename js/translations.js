@@ -3,6 +3,16 @@
  * When editing English copy, update the matching key here.
  */
 const LEG_TRANSLATIONS = {
+"Back":{"ru": "Сзади", "he": "מבט אחורי"},
+"Back photo":{"ru": "Фото сзади", "he": "תמונה מאחור"},
+"Back photo · Click to replace":{"ru": "Фото сзади · Нажмите для замены", "he": "תמונה מאחור · לחצו להחלפה"},
+"Selected back photo":{"ru": "Выбранное фото сзади", "he": "התמונה שנבחרה מאחור"},
+"Remove back photo":{"ru": "Удалить фото сзади", "he": "הסרת התמונה מאחור"},
+"back source photo":{"ru": "Исходное фото сзади", "he": "תמונת מקור מאחור"},
+"Back view of a teal wireframe leg":{"ru": "Вид сзади на бирюзовую сетчатую модель ноги", "he": "מבט אחורי על מודל רגל ברשת בצבע טורקיז"},
+"Turn away from the camera. Keep the full leg visible.":{"ru": "Повернитесь спиной к камере. Нога должна быть видна целиком.", "he": "הסתובבו עם הגב למצלמה. ודאו שכל הרגל נראית."},
+"Front, left, right and back photos":{"ru": "Фото спереди, слева, справа и сзади", "he": "תמונות מלפנים, משמאל, מימין ומאחור"},
+
   "LegSense — A new dimension": {
     ru: "LegSense — Новое измерение",
     he: "LegSense — ממד חדש",
@@ -43,10 +53,10 @@ const LEG_TRANSLATIONS = {
     ru: "измерении.",
     he: "חדש.",
   },
-  "Three photos become an interactive 3D reconstruction with volume, geometry quality and easy-to-understand health insights.":
+  "Four photos become an interactive 3D reconstruction with volume, geometry quality and easy-to-understand health insights.":
     {
-      ru: "Три фотографии превращаются в интерактивную 3D-модель с объёмом, оценкой геометрии и понятными результатами.",
-      he: "שלוש תמונות הופכות למודל תלת־ממדי אינטראקטיבי עם נפח, איכות גאומטרית ותובנות ברורות.",
+      ru: "Четыре фотографии превращаются в интерактивную 3D-модель с объёмом, оценкой геометрии и понятными результатами.",
+      he: "ארבע תמונות הופכות למודל תלת־ממדי אינטראקטיבי עם נפח, איכות גאומטרית ותובנות ברורות.",
     },
   "See how it works": {
     ru: "Как это работает",
@@ -124,9 +134,9 @@ const LEG_TRANSLATIONS = {
     ru: "Быстро и просто",
     he: "מהיר ופשוט",
   },
-  "Just 3 photos and a few seconds": {
-    ru: "Всего 3 фото и несколько секунд",
-    he: "רק 3 תמונות וכמה שניות",
+  "Just 4 photos and a few seconds": {
+    ru: "Всего 4 фото и несколько секунд",
+    he: "רק 4 תמונות וכמה שניות",
   },
   "Interactive 3D Model": {
     ru: "Интерактивная 3D-модель",
@@ -156,13 +166,13 @@ const LEG_TRANSLATIONS = {
     ru: "ПРОСТОЙ ПРОЦЕСС",
     he: "תהליך פשוט",
   },
-  "Three angles. One clear picture.": {
-    ru: "Три ракурса. Одна ясная картина.",
-    he: "שלוש זוויות. תמונה אחת ברורה.",
+  "Four angles. One clear picture.": {
+    ru: "Четыре ракурса. Одна ясная картина.",
+    he: "ארבע זוויות. תמונה אחת ברורה.",
   },
-  "Keep the same pose and distance. LegSense uses the three views to understand the shape": {
-    ru: "Сохраняйте позу и расстояние. LegSense использует три ракурса, чтобы восстановить форму",
-    he: "שמרו על אותה תנוחה ואותו מרחק. LegSense משתמש בשלוש הזוויות כדי להבין את צורת",
+  "Keep the same pose and distance. LegSense uses the four views to understand the shape": {
+    ru: "Сохраняйте позу и расстояние. LegSense использует четыре ракурса, чтобы восстановить форму",
+    he: "שמרו על אותה תנוחה ואותו מרחק. LegSense משתמש בארבע הזוויות כדי להבין את צורת",
   },
   "of your leg.": {
     ru: "вашей ноги.",
@@ -208,9 +218,9 @@ const LEG_TRANSLATIONS = {
     ru: "Готовы, когда вы готовы.",
     he: "מוכנים כשאתם מוכנים.",
   },
-  "Upload three views. Images stay in your browser in this prototype.": {
-    ru: "Загрузите три ракурса. В этом прототипе снимки остаются в браузере.",
-    he: "העלו שלוש זוויות. באב־טיפוס זה התמונות נשארות בדפדפן שלכם.",
+  "Upload four views. Images stay in your browser in this prototype.": {
+    ru: "Загрузите четыре ракурса. В этом прототипе снимки остаются в браузере.",
+    he: "העלו ארבע זוויות. באב־טיפוס זה התמונות נשארות בדפדפן שלכם.",
   },
   "Front photo": {
     ru: "Фото спереди",
@@ -240,9 +250,9 @@ const LEG_TRANSLATIONS = {
     ru: "Фото справа · Нажмите для замены",
     he: "תמונה מימין · לחצו להחלפה",
   },
-  "Full leg visible, same pose and camera height in all three views": {
-    ru: "Нога видна целиком, поза и высота камеры одинаковы на трёх снимках",
-    he: "כל הרגל נראית, התנוחה וגובה המצלמה זהים בשלוש התמונות",
+  "Full leg visible, same pose and camera height in all four views": {
+    ru: "Нога видна целиком, поза и высота камеры одинаковы на четырёх снимках",
+    he: "כל הרגל נראית, התנוחה וגובה המצלמה זהים בארבע התמונות",
   },
   "Resolution and exposure are checked on your device. Pose, framing and diagnostic suitability need confirmation; automatic recognition is not connected yet.":
     {
@@ -449,9 +459,9 @@ const LEG_TRANSLATIONS = {
     ru: "Планируемый конвейер · Обработка в прототипе пока не подключена.",
     he: "תהליך מתוכנן · העיבוד אינו מחובר באב־טיפוס זה.",
   },
-  "3 images": {
-    ru: "3 снимка",
-    he: "3 תמונות",
+  "4 images": {
+    ru: "4 снимка",
+    he: "4 תמונות",
   },
   "3D mesh": {
     ru: "3D-сетка",
@@ -473,12 +483,12 @@ const LEG_TRANSLATIONS = {
     ru: "Начните с первого шага.",
     he: "הצעד הראשון מתחיל כאן.",
   },
-  "Choose three photos to try the upload interface. This is a design preview: photos stay in your browser and no medical analysis is performed.":
+  "Choose four photos to try the upload interface. This is a design preview: photos stay in your browser and no medical analysis is performed.":
     {
-      ru: "Выберите три фото, чтобы проверить загрузку. Это прототип: снимки остаются в браузере, медицинский анализ не выполняется.",
-      he: "בחרו שלוש תמונות לניסיון ממשק ההעלאה. זהו אב־טיפוס: התמונות נשארות בדפדפן ולא מתבצע ניתוח רפואי.",
+      ru: "Выберите четыре фото, чтобы проверить загрузку. Это прототип: снимки остаются в браузере, медицинский анализ не выполняется.",
+      he: "בחרו ארבע תמונות לניסיון ממשק ההעלאה. זהו אב־טיפוס: התמונות נשארות בדפדפן ולא מתבצע ניתוח רפואי.",
     },
-  "Front, left and right photos": {
+  "Front, left, right and back photos": {
     ru: "Фото спереди, слева и справа",
     he: "תמונות מלפנים, משמאל ומימין",
   },
@@ -599,9 +609,9 @@ const LEG_TRANSLATIONS = {
     ru: "Демонстрация · Ваши снимки остаются на устройстве.",
     he: "תהליך לדוגמה · התמונות נשארות במכשיר הזה.",
   },
-  "One of the images is missing. Please select all three views again.": {
-    ru: "Не хватает одного снимка. Выберите все три ракурса заново.",
-    he: "חסרה תמונה. בחרו שוב את כל שלוש הזוויות.",
+  "One of the images is missing. Please select all four views again.": {
+    ru: "Не хватает одного снимка. Выберите все четыре ракурса заново.",
+    he: "חסרה תמונה. בחרו שוב את כל ארבע הזוויות.",
   },
   "Sample images could not be loaded. Try again or select your own photos.": {
     ru: "Не удалось загрузить примеры. Повторите или выберите свои фотографии.",
@@ -651,13 +661,13 @@ const LEG_TRANSLATIONS = {
     ru: "Перетащите по одному фото в каждое поле.",
     he: "גררו תמונה אחת לכל שדה.",
   },
-  "Three photos selected. Enter a leg length between 10 and 150 cm.": {
-    ru: "Выбраны три снимка. Введите длину ноги от 10 до 150 см.",
-    he: "נבחרו שלוש תמונות. הזינו אורך רגל בין 10 ל־150 ס״מ.",
+  "Four photos selected. Enter a leg length between 10 and 150 cm.": {
+    ru: "Выбраны четыре снимка. Введите длину ноги от 10 до 150 см.",
+    he: "נבחרו ארבע תמונות. הזינו אורך רגל בין 10 ל־150 ס״מ.",
   },
-  "Three photos selected. Ready for the next step.": {
-    ru: "Три снимка выбраны. Всё готово к следующему шагу.",
-    he: "נבחרו שלוש תמונות. מוכנים לשלב הבא.",
+  "Four photos selected. Ready for the next step.": {
+    ru: "Четыре снимка выбраны. Всё готово к следующему шагу.",
+    he: "נבחרו ארבע תמונות. מוכנים לשלב הבא.",
   },
   "LegSense demo report": {
     ru: "Демонстрационный отчёт LegSense",
@@ -809,10 +819,10 @@ const LEG_TRANSLATIONS = {
     ru: "Понимать больше.",
     he: "להבין טוב יותר.",
   },
-  "An AI research project that turns three ordinary photos into a way to explore the shape and volume of a leg.":
+  "An AI research project that turns four ordinary photos into a way to explore the shape and volume of a leg.":
     {
-      ru: "Исследовательский AI-проект, который превращает три обычные фотографии в инструмент изучения формы и объёма ноги.",
-      he: "פרויקט מחקר בבינה מלאכותית שהופך שלוש תמונות רגילות לדרך לחקור את צורת הרגל ואת נפחה.",
+      ru: "Исследовательский AI-проект, который превращает четыре обычные фотографии в инструмент изучения формы и объёма ноги.",
+      he: "פרויקט מחקר בבינה מלאכותית שהופך ארבע תמונות רגילות לדרך לחקור את צורת הרגל ואת נפחה.",
     },
   "Discover the purpose": {
     ru: "Узнать о цели проекта",
@@ -830,9 +840,9 @@ const LEG_TRANSLATIONS = {
     ru: "03 / СПРАВА",
     he: "03 / מימין",
   },
-  "3 PHOTOS → 3D GEOMETRY": {
-    ru: "3 ФОТО → 3D-ГЕОМЕТРИЯ",
-    he: "3 תמונות ← גאומטריה תלת־ממדית",
+  "4 PHOTOS → 3D GEOMETRY": {
+    ru: "4 ФОТО → 3D-ГЕОМЕТРИЯ",
+    he: "4 תמונות ← גאומטריה תלת־ממדית",
   },
   "Illustration of the concept, not a reconstruction of your leg.": {
     ru: "Иллюстрация идеи, а не реконструкция вашей ноги.",
@@ -860,10 +870,10 @@ const LEG_TRANSLATIONS = {
       ru: "Небольшие изменения сложно оценивать по памяти или одному фото. Повторяемые измерения могут дать пользователям и врачам более ясную картину динамики для совместного обсуждения.",
       he: "קשה להעריך שינויים קטנים מהזיכרון או מתמונה בודדת. מדידות עקביות עשויות לספק לאנשים ולצוותים רפואיים תיעוד ברור יותר לדיון לאורך זמן.",
     },
-  "The research question: how accurately and consistently can we measure leg volume from three photographs?":
+  "The research question: how accurately and consistently can we measure leg volume from four photographs?":
     {
-      ru: "Вопрос исследования: насколько точно и стабильно можно измерять объём ноги по трём фотографиям?",
-      he: "שאלת המחקר: באיזו מידת דיוק ועקביות אפשר למדוד נפח רגל משלוש תמונות?",
+      ru: "Вопрос исследования: насколько точно и стабильно можно измерять объём ноги по четырём фотографиям?",
+      he: "שאלת המחקר: באיזו מידת דיוק ועקביות אפשר למדוד נפח רגל מארבע תמונות?",
     },
   "FROM PHOTOS TO INSIGHT": {
     ru: "ОТ ФОТОГРАФИЙ К ПОНИМАНИЮ",
@@ -901,14 +911,14 @@ const LEG_TRANSLATIONS = {
     ru: "ЕДИНЫЕ УСЛОВИЯ СЪЁМКИ",
     he: "התחלה עקבית",
   },
-  "Three views. The same pose.": {
-    ru: "Три ракурса. Одна поза.",
-    he: "שלוש זוויות. אותה תנוחה.",
+  "Four views. The same pose.": {
+    ru: "Четыре ракурса. Одна поза.",
+    he: "ארבע זוויות. אותה תנוחה.",
   },
-  "Take one photo from the front, one from the left and one from the right. Keep the whole target area visible, with consistent lighting, pose and camera height.":
+  "Take one photo from the front, one from the left, one from the right and one from the back. Keep the whole target area visible, with consistent lighting, pose and camera height.":
     {
-      ru: "Сделайте по одному снимку спереди, слева и справа. Вся область измерения должна быть видна; сохраняйте освещение, позу и высоту камеры.",
-      he: "צלמו תמונה מלפנים, משמאל ומימין. ודאו שכל האזור הנמדד נראה, ושמרו על תאורה, תנוחה וגובה מצלמה עקביים.",
+      ru: "Сделайте по одному снимку спереди, слева, справа и сзади. Вся область измерения должна быть видна; сохраняйте освещение, позу и высоту камеры.",
+      he: "צלמו תמונה מלפנים, משמאל, מימין ומאחור. ודאו שכל האזור הנמדד נראה, ושמרו על תאורה, תנוחה וגובה מצלמה עקביים.",
     },
   "The measured leg length provides a reference for real-world scale. Clear capture instructions help make repeat scans comparable.":
     {

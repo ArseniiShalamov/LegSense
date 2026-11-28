@@ -96,7 +96,7 @@ are in the `rings` array in `js/hero.js`.
 
 The illustrations are local SVG files in `assets/`. Replace them as needed and
 update the HTML `src` and `alt` attributes. Update `alt` translations too.
-The sample-run button uses these same three files. If you rename them, also
+The sample-run button uses these same four files. If you rename them, also
 update the paths in the `#sample-run` handler in `analysis.js`.
 
 ## Change the photo size limit
@@ -109,7 +109,7 @@ If you change it, update the message “Please choose an image smaller than
 
 1. Start a local HTTP server and refresh the page.
 2. Check English, Russian and Hebrew.
-3. Select the three sample images, run the demo and wait for the result.
+3. Select the four sample images, run the demo and wait for the result.
 4. Check photo replacement, cancellation, history and report downloads.
 5. Narrow the browser window to check the mobile layout.
 6. If something breaks, open the browser console. Common causes are missing

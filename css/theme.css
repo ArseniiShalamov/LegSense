@@ -426,3 +426,84 @@ html[dir="rtl"].scroll-motion .scroll-reveal[data-reveal="slide"]:not(.is-visibl
     transition: none !important;
   }
 }
+
+/* Four-view capture layout: front, left, right and back. */
+.angle-grid,.upload-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+@media(max-width:1050px){.angle-grid,.upload-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.angle-grid,.upload-grid{grid-template-columns:1fr;}}
+.capture-art{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.capture-art img{width:100%;}
+.capture-art img:nth-child(4){animation-delay:-3s;}
+
+/* Keep the hero controls below the canvas, outside the animated rings. */
+.hero .visual{margin-bottom:76px;}
+.hero .controls{top:calc(100% + 10px);bottom:auto;width:100%;justify-content:center;flex-wrap:wrap;white-space:normal;text-align:center;font-size:12px;row-gap:8px;}
+.hero .controls button{flex-shrink:0;}
+
+/* Interactive affordances on both pages. Individual transforms preserve reveal animations. */
+:root {
+  --interaction-glow: #1baf912b;
+  --interaction-link: #087b6b;
+  --interaction-tint: #e0f5ef;
+}
+html[data-theme="dark"] {
+  --interaction-glow: #67edce30;
+  --interaction-link: #a3f6de;
+  --interaction-tint: #234a50;
+}
+:where(button, a[href], select, .photo-picker, input[type="number"]) {
+  transition: translate .2s ease, scale .15s ease, box-shadow .2s ease,
+    border-color .2s ease, background-color .2s ease, color .2s ease;
+}
+:where(a[href], select, .capture-checks label, input[type="checkbox"]) { cursor: pointer; }
+:where(button, a[href], select, input):focus-visible {
+  outline: 3px solid #2bb99d;
+  outline-offset: 4px;
+}
+.photo-picker:has(input:disabled) { cursor: default; }
+button:disabled { cursor: not-allowed; }
+@media (hover: hover) and (pointer: fine) {
+  :where(button:not(:disabled), a.pill, a.secondary):hover {
+    translate: 0 -2px;
+    box-shadow: 0 6px 18px var(--interaction-glow);
+  }
+  :where(.pill:not(:disabled), a.pill):hover {
+    box-shadow: 0 8px 25px var(--interaction-glow), 0 0 0 3px var(--interaction-glow);
+    border-color: #6edac5;
+  }
+  :where(.secondary, .controls button, .theme-toggle, .language):hover {
+    background-color: var(--interaction-tint);
+    border-color: #54bfa9;
+  }
+  .text-button:not(:disabled):hover,
+  .history-summary button:not(:disabled):hover,
+  a[href]:not(.pill):not(.secondary):not(.logo):hover {
+    color: var(--interaction-link);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1.5px;
+  }
+  .journey-tabs button:not([aria-selected="true"]):hover {
+    background-color: var(--interaction-tint);
+    color: var(--interaction-link);
+  }
+  .photo-picker:has(input:not(:disabled)):hover {
+    translate: 0 -3px;
+    border-color: #2ab49a;
+    box-shadow: 0 8px 24px var(--interaction-glow), 0 0 0 3px var(--interaction-glow);
+  }
+  .photo-picker:has(input:disabled):hover {
+    translate: none;
+    box-shadow: none;
+  }
+  .upload-plus { transition: scale .22s ease, background-color .22s ease; }
+  .photo-picker:has(input:not(:disabled)):hover .upload-plus { scale: 1.1; }
+  .remove-photo:not(:disabled):hover { background-color: #9e3745; color: white; }
+  .measurement input:not(:disabled):hover { border-color: #2ab49a; }
+  .capture-checks label:has(input:not(:disabled)):hover { color: var(--interaction-link); }
+}
+:where(button:not(:disabled), a.pill, a.secondary):active { translate: 0 0; scale: .98; }
+@media (prefers-reduced-motion: reduce) {
+  :where(button, a[href], select, .photo-picker, input, .upload-plus) { transition: none !important; }
+  :where(button, a[href], .photo-picker, .upload-plus):is(:hover, :active) { translate: none !important; scale: none !important; }
+}

@@ -7,7 +7,7 @@ they do not describe an existing API.
 ## Current implementation
 
 `js/uploads.js` stores selected files in `selectedPhotos`, using the keys
-`front`, `left` and `right`. The measured leg length is available in `lengthInput`.
+`front`, `left`, `right` and `back`. The measured leg length is available in `lengthInput`.
 
 In `js/analysis.js`:
 
@@ -20,7 +20,7 @@ In `js/analysis.js`:
 
 ## When the backend is ready
 
-1. In `begin()`, create `FormData` containing the three photos and leg length.
+1. In `begin()`, create `FormData` containing the four photos and leg length.
 2. Send it to the agreed API endpoint. Do not put secret credentials in browser code.
 3. Receive actual processing stages using an agreed mechanism, such as job status
    polling or server events. Progress should reflect backend work rather than

@@ -37,16 +37,16 @@
   } catch {}
   const scanBtn = $("#scan-action");
 
-  // Form readiness: three photos, leg length and confirmed pose.
+  // Form readiness: four photos, leg length and confirmed pose.
   function refresh() {
     scanBtn.disabled =
       busy ||
       pending.size > 0 ||
-      selectedPhotos.size !== 3 ||
+      selectedPhotos.size !== 4 ||
       !pose.checked ||
       !lengthInput.value ||
       !lengthInput.validity.valid;
-    if (!busy && selectedPhotos.size === 3)
+    if (!busy && selectedPhotos.size === 4)
       scanStatus.textContent = !pose.checked
         ? "Confirm the pose and framing checklist to continue."
         : scanBtn.disabled
@@ -263,10 +263,10 @@
     $("#flow-title").textContent = "Bringing the shape to life.";
     $("#flow-subtitle").textContent = "Demonstration sequence · Your photos stay on this device.";
     $("#source-thumbs").replaceChildren();
-    for (const view of ["front", "left", "right"]) {
+    for (const view of ["front", "left", "right", "back"]) {
       const record = selectedPhotos.get(view);
       if (!record) {
-        fail("One of the images is missing. Please select all three views again.");
+        fail("One of the images is missing. Please select all four views again.");
         return;
       }
       const img = new Image();
@@ -291,8 +291,8 @@
   $("#sample-run").onclick = async () => {
     if (busy) return;
     try {
-      for (const view of ["front", "left", "right"]) {
-        const response = await fetch("assets/" + view + ".svg");
+      for (const view of ["front", "left", "right", "back"]) {
+        const response = await fetch("assets/" + view + "-framed.svg");
         if (!response.ok)
           throw Error("Sample images could not be loaded. Try again or select your own photos.");
         const file = new File([await response.blob()], view + "-sample.svg", {

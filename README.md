@@ -45,7 +45,8 @@ LegSense/
 ├── assets/
 │   ├── front.svg           Front-view leg illustration
 │   ├── left.svg            Left-view leg illustration
-│   └── right.svg           Right-view leg illustration
+│   ├── right.svg           Right-view leg illustration
+│   └── back.svg            Back-view leg illustration
 ├── docs/
 │   ├── EDITING.md          How to edit copy, styles and animations
 │   └── INTEGRATION.md      Future AI pipeline integration points
@@ -73,7 +74,7 @@ The background retains the saved 128-particle configuration.
 - Rotating sample 3D leg, manual rotation and pause controls.
 - Background particles with smooth cursor attraction.
 - Scroll reveal effects and reduced-motion support.
-- Three photo inputs with drag-and-drop, preview and individual replacement.
+- Four photo inputs with drag-and-drop, preview and individual replacement.
 - Image type, file size, resolution and exposure checks.
 - User confirmation of pose and framing, plus measured leg length input.
 - Animated mesh-building demonstration and results screen.

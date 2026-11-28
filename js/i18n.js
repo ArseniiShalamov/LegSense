@@ -57,8 +57,8 @@
     if (trimmed.includes("photo(s) selected.")) {
       const n = parseInt(trimmed) || 0;
       return lang === "ru"
-        ? `Выбрано фото: ${n}. Выберите ровно 3 снимка.`
-        : `נבחרו ${n} תמונות. בחרו בדיוק 3 תמונות.`;
+        ? `Выбрано фото: ${n}. Выберите ровно 4 снимка.`
+        : `נבחרו ${n} תמונות. בחרו בדיוק 4 תמונות.`;
     }
     // Quality checks can contain several complete messages in a single text node.
     let messages = source;
